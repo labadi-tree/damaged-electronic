@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Circuit Board Damage Analyzer",
+  "description": "An intelligent tool that analyzes images of circuit boards to identify the board, its function, and any damaged components using Gemini AI. Users can upload a mandatory front-facing image, an optional back image, and an optional name for a comprehensive analysis.",
+  "requestFramePermissions": []
+}
